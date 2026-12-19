@@ -270,5 +270,22 @@
         "top": 1,
         "bot": 1,
         "hs": []
+    },
+    "20261219": {
+        "startdate": "20261218",
+        "fullstartdate": "202612181600",
+        "enddate": "20261219",
+        "url": "/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg\u0026rf=LaDigue_1920x1080.jpg\u0026pid=hp",
+        "urlbase": "/th?id=OHR.Ailuropoda_ZH-CN5419382955",
+        "copyright": "两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)",
+        "copyrightlink": "https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB\u0026form=hpcapt\u0026mkt=zh-cn",
+        "title": "黑白相映的冬天",
+        "quiz": "/search?q=Bing+homepage+quiz\u0026filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22\u0026FORM=HPQUIZ",
+        "wp": true,
+        "hsh": "0b115d5cf7af13a724ac7610c7f15c9d",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": []
     }
 }
