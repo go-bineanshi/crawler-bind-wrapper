@@ -321,5 +321,22 @@
         "top": 1,
         "bot": 1,
         "hs": []
+    },
+    "20261222": {
+        "startdate": "20261221",
+        "fullstartdate": "202612211600",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg\u0026rf=LaDigue_1920x1080.jpg\u0026pid=hp",
+        "urlbase": "/th?id=OHR.KunmingSolstice_ZH-CN2654615633",
+        "copyright": "七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E5%86%AC%E8%87%B3\u0026form=hpcapt\u0026mkt=zh-cn",
+        "title": "最长之夜的金色光芒",
+        "quiz": "/search?q=Bing+homepage+quiz\u0026filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22\u0026FORM=HPQUIZ",
+        "wp": true,
+        "hsh": "4eee9ee68676cb574e3896d17a9a52a3",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": []
     }
 }
